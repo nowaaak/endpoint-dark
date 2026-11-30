@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.1
+
+- Activity Bar: support for the modern UI in VS Code 1.148. The active item now shows an ember tile with an orange icon, hover shows a neutral tile.
+- Product icons: view icons in the Activity Bar and panel are drawn at 80 % for a calmer look.
+- Context menus and lists: visible hover background, selected items now stand out more clearly than hovered ones.
+
 ## 0.4.0
 
 - New **Endpunkt Product Icons**: rounded outline icons for the Activity Bar (Explorer, Search, Source Control, Run, Extensions, Accounts, Settings), tree arrows and common buttons.
