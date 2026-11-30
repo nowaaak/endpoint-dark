@@ -1,4 +1,4 @@
-# Endpunkt Dark
+# Endpoint Dark
 
 A dark theme for VS Code with matching file icons and product icons. Cool graphite surfaces and a single warm ember accent (`#ff8c42`) as the end point: status bar, cursor, keywords.
 
@@ -6,10 +6,10 @@ A dark theme for VS Code with matching file icons and product icons. Cool graphi
 
 | Choice | Where to pick it |
 | --- | --- |
-| **Endpunkt Dark**: orange status bar | Color Theme |
-| **Endpunkt Dark (Quiet)**: dark status bar, orange only as an accent | Color Theme |
-| **Endpunkt Icons**: slim glyph icons in the theme palette, folders with a small orange end point | File Icon Theme |
-| **Endpunkt Product Icons**: rounded outline icons for the Activity Bar, tree arrows and common buttons | Product Icon Theme |
+| **Endpoint Dark**: orange status bar | Color Theme |
+| **Endpoint Dark (Quiet)**: dark status bar, orange only as an accent | Color Theme |
+| **Endpoint Icons**: slim glyph icons in the theme palette, folders with a small orange end point | File Icon Theme |
+| **Endpoint Product Icons**: rounded outline icons for the Activity Bar, tree arrows and common buttons | Product Icon Theme |
 
 ## Syntax colors
 
@@ -36,9 +36,9 @@ Semantic highlighting is enabled and used by TypeScript, Rust and Python.
 
 ## Setup
 
-1. Color theme: press `Ctrl+K Ctrl+T` and pick **Endpunkt Dark** or **Endpunkt Dark (Quiet)**.
-2. File icons: open the Command Palette (`Ctrl+Shift+P`), run **Preferences: File Icon Theme** and pick **Endpunkt Icons**.
-3. Activity Bar and UI icons: run **Preferences: Product Icon Theme** and pick **Endpunkt Product Icons**.
+1. Color theme: press `Ctrl+K Ctrl+T` and pick **Endpoint Dark** or **Endpoint Dark (Quiet)**.
+2. File icons: open the Command Palette (`Ctrl+Shift+P`), run **Preferences: File Icon Theme** and pick **Endpoint Icons**.
+3. Activity Bar and UI icons: run **Preferences: Product Icon Theme** and pick **Endpoint Product Icons**.
 
 ## Customize
 
@@ -46,7 +46,7 @@ Override the accent per user without touching the theme:
 
 ```json
 "workbench.colorCustomizations": {
-  "[Endpunkt Dark]": {
+  "[Endpoint Dark]": {
     "statusBar.background": "#4fd1c5",
     "tab.activeBorderTop": "#4fd1c5"
   }
@@ -67,6 +67,6 @@ Releases are published by GitHub Actions through Trusted Publishing: push a tag 
 
 ## Credits
 
-The file icon glyphs come from [Seti UI](https://github.com/jesseweed/seti-ui) by Jesse Weed (MIT), as bundled with VS Code, recolored to the Endpunkt palette. The product icons use [Lucide](https://lucide.dev) (ISC). See `ThirdPartyNotices.txt`.
+The file icon glyphs come from [Seti UI](https://github.com/jesseweed/seti-ui) by Jesse Weed (MIT), as bundled with VS Code, recolored to the Endpoint palette. The product icons use [Lucide](https://lucide.dev) (ISC). See `ThirdPartyNotices.txt`.
 
 Made by Nowak Development.

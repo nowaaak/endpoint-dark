@@ -2,7 +2,7 @@
   "name": "endpoint-dark",
   "displayName": "Endpoint Dark",
   "description": "A dark theme with cool graphite surfaces and a single warm ember accent, plus matching file icons and product icons. Broad syntax highlighting for web, systems languages, scripts and config formats.",
-  "version": "0.4.1",
+  "version": "0.5.0",
   "publisher": "nowak-development",
   "author": {
     "name": "Nowak Development"
@@ -10,12 +10,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/nowaaak/endpunkt-dark.git"
+    "url": "https://github.com/nowaaak/endpoint-dark.git"
   },
   "bugs": {
-    "url": "https://github.com/nowaaak/endpunkt-dark/issues"
+    "url": "https://github.com/nowaaak/endpoint-dark/issues"
   },
-  "homepage": "https://github.com/nowaaak/endpunkt-dark#readme",
+  "homepage": "https://github.com/nowaaak/endpoint-dark#readme",
   "icon": "icon.png",
   "galleryBanner": {
     "color": "#0f1218",
@@ -43,30 +43,30 @@
   "contributes": {
     "themes": [
       {
-        "label": "Endpunkt Dark",
+        "label": "Endpoint Dark",
         "uiTheme": "vs-dark",
-        "path": "./themes/endpunkt-dark-color-theme.json"
+        "path": "./themes/endpoint-dark-color-theme.json"
       },
       {
-        "label": "Endpunkt Dark (Quiet)",
+        "label": "Endpoint Dark (Quiet)",
         "uiTheme": "vs-dark",
-        "path": "./themes/endpunkt-dark-quiet-color-theme.json"
+        "path": "./themes/endpoint-dark-quiet-color-theme.json"
       }
     ],
     "iconThemes": [
       {
-        "id": "endpunkt-icons",
-        "label": "Endpunkt Icons",
-        "path": "./icons/endpunkt-icon-theme.json"
+        "id": "endpoint-icons",
+        "label": "Endpoint Icons",
+        "path": "./icons/endpoint-icon-theme.json"
       }
     ],
     "configurationDefaults": {
-      "[Endpunkt Dark]": {
+      "[Endpoint Dark]": {
         "editor.bracketPairColorization.enabled": true,
         "editor.guides.bracketPairs": "active",
         "editor.semanticHighlighting.enabled": true
       },
-      "[Endpunkt Dark (Quiet)]": {
+      "[Endpoint Dark (Quiet)]": {
         "editor.bracketPairColorization.enabled": true,
         "editor.guides.bracketPairs": "active",
         "editor.semanticHighlighting.enabled": true
@@ -74,9 +74,9 @@
     },
     "productIconThemes": [
       {
-        "id": "endpunkt-product-icons",
-        "label": "Endpunkt Product Icons",
-        "path": "./producticons/endpunkt-product-icon-theme.json"
+        "id": "endpoint-product-icons",
+        "label": "Endpoint Product Icons",
+        "path": "./producticons/endpoint-product-icon-theme.json"
       }
     ]
   }

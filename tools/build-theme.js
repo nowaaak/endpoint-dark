@@ -1,4 +1,4 @@
-// Erzeugt themes/endpunkt-dark-color-theme.json aus der Palette.
+// Erzeugt themes/endpoint-dark-color-theme.json aus der Palette.
 // Aufruf: node build-theme.js <ausgabe-datei>
 const fs = require('fs');
 
@@ -619,8 +619,8 @@ const quietColors = {
 };
 
 const variants = [
-  { file: 'endpunkt-dark-color-theme.json', name: 'Endpunkt Dark', colors },
-  { file: 'endpunkt-dark-quiet-color-theme.json', name: 'Endpunkt Dark (Quiet)', colors: quietColors },
+  { file: 'endpoint-dark-color-theme.json', name: 'Endpoint Dark', colors },
+  { file: 'endpoint-dark-quiet-color-theme.json', name: 'Endpoint Dark (Quiet)', colors: quietColors },
 ];
 
 const outDir = process.argv[2];

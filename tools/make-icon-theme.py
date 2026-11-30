@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
-"""Baut 'Endpunkt Icons': Seti-Glyphen (MIT, jesseweed/seti-ui, via vscode-theme-seti)
-in der Endpunkt-Palette, plus eigene Ordner-Icons mit Endpunkt.
+"""Baut 'Endpoint Icons': Seti-Glyphen (MIT, jesseweed/seti-ui, via vscode-theme-seti)
+in der Endpoint-Palette, plus eigene Ordner-Icons mit Endpunkt.
 Aufruf: python3 make-icon-theme.py <seti-quelle> <icons-ordner>"""
 import json, os, shutil, sys, glob
 
 SRC, OUT = sys.argv[1], sys.argv[2]
 seti = json.load(open(os.path.join(SRC, 'vs-seti-icon-theme.json'), encoding='utf-8'))
 
-# Seti-Farbfamilien (Dark) -> Endpunkt-Palette
+# Seti-Farbfamilien (Dark) -> Endpoint-Palette
 RECOLOR = {
     '#519aba': '#6cb4ff',  # blau   -> Himmelblau
     '#cc3e44': '#ff6b81',  # rot    -> Rot
@@ -96,7 +96,7 @@ missing = sorted(u for u in used if u not in defs)
 if missing:
     raise SystemExit(f'Verweise ohne Definition: {missing}')
 
-json.dump(theme, open(os.path.join(OUT, 'endpunkt-icon-theme.json'), 'w', encoding='utf-8'), indent=2, ensure_ascii=False)
+json.dump(theme, open(os.path.join(OUT, 'endpoint-icon-theme.json'), 'w', encoding='utf-8'), indent=2, ensure_ascii=False)
 shutil.copy(os.path.join(SRC, 'seti.woff'), os.path.join(OUT, 'seti.woff'))
 print(f'{len(defs)} Definitionen, {len(theme["fileExtensions"])} Endungen, {len(theme["fileNames"])} Dateinamen, '
       f'{len(theme["languageIds"])} Sprachen -> {OUT}')

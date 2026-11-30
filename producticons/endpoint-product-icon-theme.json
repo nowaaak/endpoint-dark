@@ -1,10 +1,10 @@
 {
   "fonts": [
     {
-      "id": "endpunkt-product-icons",
+      "id": "endpoint-product-icons",
       "src": [
         {
-          "path": "./endpunkt-icons.woff",
+          "path": "./endpoint-icons.woff",
           "format": "woff"
         }
       ],
@@ -12,10 +12,10 @@
       "style": "normal"
     },
     {
-      "id": "endpunkt-bar-icons",
+      "id": "endpoint-bar-icons",
       "src": [
         {
-          "path": "./endpunkt-bar-icons.woff",
+          "path": "./endpoint-bar-icons.woff",
           "format": "woff"
         }
       ],
@@ -26,75 +26,75 @@
   "iconDefinitions": {
     "explorer-view-icon": {
       "fontCharacter": "\\e0cf",
-      "fontId": "endpunkt-bar-icons"
+      "fontId": "endpoint-bar-icons"
     },
     "open-editors-view-icon": {
       "fontCharacter": "\\e0cf",
-      "fontId": "endpunkt-bar-icons"
+      "fontId": "endpoint-bar-icons"
     },
     "outline-view-icon": {
       "fontCharacter": "\\e408",
-      "fontId": "endpunkt-bar-icons"
+      "fontId": "endpoint-bar-icons"
     },
     "timeline-view-icon": {
       "fontCharacter": "\\e1f5",
-      "fontId": "endpunkt-bar-icons"
+      "fontId": "endpoint-bar-icons"
     },
     "search-view-icon": {
       "fontCharacter": "\\e151",
-      "fontId": "endpunkt-bar-icons"
+      "fontId": "endpoint-bar-icons"
     },
     "source-control-view-icon": {
       "fontCharacter": "\\e0e2",
-      "fontId": "endpunkt-bar-icons"
+      "fontId": "endpoint-bar-icons"
     },
     "run-view-icon": {
       "fontCharacter": "\\e50e",
-      "fontId": "endpunkt-bar-icons"
+      "fontId": "endpoint-bar-icons"
     },
     "extensions-view-icon": {
       "fontCharacter": "\\e4fa",
-      "fontId": "endpunkt-bar-icons"
+      "fontId": "endpoint-bar-icons"
     },
     "remote-explorer-view-icon": {
       "fontCharacter": "\\e11d",
-      "fontId": "endpunkt-bar-icons"
+      "fontId": "endpoint-bar-icons"
     },
     "test-view-icon": {
       "fontCharacter": "\\e0d5",
-      "fontId": "endpunkt-bar-icons"
+      "fontId": "endpoint-bar-icons"
     },
     "accounts-view-bar-icon": {
       "fontCharacter": "\\e462",
-      "fontId": "endpunkt-bar-icons"
+      "fontId": "endpoint-bar-icons"
     },
     "settings-view-bar-icon": {
       "fontCharacter": "\\e154",
-      "fontId": "endpunkt-bar-icons"
+      "fontId": "endpoint-bar-icons"
     },
     "terminal-view-icon": {
       "fontCharacter": "\\e20a",
-      "fontId": "endpunkt-bar-icons"
+      "fontId": "endpoint-bar-icons"
     },
     "debug-console-view-icon": {
       "fontCharacter": "\\e181",
-      "fontId": "endpunkt-bar-icons"
+      "fontId": "endpoint-bar-icons"
     },
     "markers-view-icon": {
       "fontCharacter": "\\e193",
-      "fontId": "endpunkt-bar-icons"
+      "fontId": "endpoint-bar-icons"
     },
     "output-view-icon": {
       "fontCharacter": "\\e45f",
-      "fontId": "endpunkt-bar-icons"
+      "fontId": "endpoint-bar-icons"
     },
     "comments-view-icon": {
       "fontCharacter": "\\e117",
-      "fontId": "endpunkt-bar-icons"
+      "fontId": "endpoint-bar-icons"
     },
     "settings-sync-view-icon": {
       "fontCharacter": "\\e145",
-      "fontId": "endpunkt-bar-icons"
+      "fontId": "endpoint-bar-icons"
     },
     "chevron-right": {
       "fontCharacter": "\\e06f"

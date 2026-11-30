@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Baut das Product Icon Theme 'Endpunkt Product Icons' aus der Lucide-Icon-Schrift (ISC).
+"""Baut das Product Icon Theme 'Endpoint Product Icons' aus der Lucide-Icon-Schrift (ISC).
 Aufruf: python3 make-product-icons.py <lucide-font-ordner> <ausgabe-ordner>"""
 import json, os, sys
 from fontTools import subset
 from fontTools.pens.transformPen import TransformPen
 from fontTools.pens.ttGlyphPen import TTGlyphPen
 
-BAR_FONT = 'endpunkt-bar-icons'
+BAR_FONT = 'endpoint-bar-icons'
 BAR_SCALE = 0.8
 
 SRC, OUT = sys.argv[1], sys.argv[2]
@@ -50,7 +50,7 @@ font = subset.load_font(os.path.join(SRC, 'lucide.woff'), opts)
 sub = subset.Subsetter(opts)
 sub.populate(unicodes=codepoints)
 sub.subset(font)
-woff = os.path.join(OUT, 'endpunkt-icons.woff')
+woff = os.path.join(OUT, 'endpoint-icons.woff')
 subset.save_font(font, woff, opts)
 
 bar_keys = sorted(k for k in MAP if k.endswith(('-view-icon', '-view-bar-icon')))
@@ -93,12 +93,12 @@ def definition(key, name):
 
 
 theme = {
-    'fonts': [{'id': 'endpunkt-product-icons', 'src': [{'path': './endpunkt-icons.woff', 'format': 'woff'}],
+    'fonts': [{'id': 'endpoint-product-icons', 'src': [{'path': './endpoint-icons.woff', 'format': 'woff'}],
                'weight': 'normal', 'style': 'normal'},
               {'id': BAR_FONT, 'src': [{'path': f'./{BAR_FONT}.woff', 'format': 'woff'}],
                'weight': 'normal', 'style': 'normal'}],
     'iconDefinitions': {k: definition(k, v) for k, v in MAP.items()},
 }
-json.dump(theme, open(os.path.join(OUT, 'endpunkt-product-icon-theme.json'), 'w', encoding='utf-8'), indent=2)
+json.dump(theme, open(os.path.join(OUT, 'endpoint-product-icon-theme.json'), 'w', encoding='utf-8'), indent=2)
 print(f'{len(MAP)} Icon-IDs, {len(codepoints)} Glyphen, woff {os.path.getsize(woff)} Bytes -> {OUT}')
 print(f'{len(bar_keys)} Leisten-Icons, {len(bar_codepoints)} Glyphen auf {BAR_SCALE:.0%}, woff {os.path.getsize(bar_woff)} Bytes')

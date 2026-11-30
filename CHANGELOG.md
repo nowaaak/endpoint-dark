@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.0
+
+- Renamed everything to **Endpoint**: **Endpoint Dark**, **Endpoint Dark (Quiet)**, **Endpoint Icons** and **Endpoint Product Icons**.
+- Breaking: theme labels and icon theme ids changed. If VS Code falls back to the default theme after the update, pick the Endpoint themes again (`workbench.colorTheme`, `workbench.iconTheme`, `workbench.productIconTheme`).
+
 ## 0.4.1
 
 - Activity Bar: support for the modern UI in VS Code 1.148. The active item now shows an ember tile with an orange icon, hover shows a neutral tile.
