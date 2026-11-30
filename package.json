@@ -1,0 +1,83 @@
+{
+  "name": "endpunkt-dark",
+  "displayName": "Endpunkt Dark",
+  "description": "A dark theme with cool graphite surfaces and a single warm ember accent, plus matching file icons and product icons. Broad syntax highlighting for web, systems languages, scripts and config formats.",
+  "version": "0.4.0",
+  "publisher": "nowak-development",
+  "author": {
+    "name": "Nowak Development"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nowaaak/endpunkt-dark.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nowaaak/endpunkt-dark/issues"
+  },
+  "homepage": "https://github.com/nowaaak/endpunkt-dark#readme",
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#0f1218",
+    "theme": "dark"
+  },
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark",
+    "dark theme",
+    "icon theme",
+    "file icons",
+    "product icons",
+    "ember",
+    "typescript",
+    "rust",
+    "lua",
+    "python"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Endpunkt Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/endpunkt-dark-color-theme.json"
+      },
+      {
+        "label": "Endpunkt Dark (Quiet)",
+        "uiTheme": "vs-dark",
+        "path": "./themes/endpunkt-dark-quiet-color-theme.json"
+      }
+    ],
+    "iconThemes": [
+      {
+        "id": "endpunkt-icons",
+        "label": "Endpunkt Icons",
+        "path": "./icons/endpunkt-icon-theme.json"
+      }
+    ],
+    "configurationDefaults": {
+      "[Endpunkt Dark]": {
+        "editor.bracketPairColorization.enabled": true,
+        "editor.guides.bracketPairs": "active",
+        "editor.semanticHighlighting.enabled": true
+      },
+      "[Endpunkt Dark (Quiet)]": {
+        "editor.bracketPairColorization.enabled": true,
+        "editor.guides.bracketPairs": "active",
+        "editor.semanticHighlighting.enabled": true
+      }
+    },
+    "productIconThemes": [
+      {
+        "id": "endpunkt-product-icons",
+        "label": "Endpunkt Product Icons",
+        "path": "./producticons/endpunkt-product-icon-theme.json"
+      }
+    ]
+  }
+}

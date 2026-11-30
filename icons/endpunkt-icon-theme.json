@@ -1,0 +1,1258 @@
+{
+  "fonts": [
+    {
+      "id": "seti",
+      "src": [
+        {
+          "path": "./seti.woff",
+          "format": "woff"
+        }
+      ],
+      "weight": "normal",
+      "style": "normal",
+      "size": "150%"
+    }
+  ],
+  "iconDefinitions": {
+    "_R": {
+      "fontCharacter": "\\E001",
+      "fontColor": "#6cb4ff"
+    },
+    "_argdown": {
+      "fontCharacter": "\\E003",
+      "fontColor": "#6cb4ff"
+    },
+    "_asm": {
+      "fontCharacter": "\\E004",
+      "fontColor": "#ff6b81"
+    },
+    "_audio": {
+      "fontCharacter": "\\E005",
+      "fontColor": "#b6a6f7"
+    },
+    "_babel": {
+      "fontCharacter": "\\E006",
+      "fontColor": "#f4c06a"
+    },
+    "_bazel": {
+      "fontCharacter": "\\E007",
+      "fontColor": "#8fd9a8"
+    },
+    "_bazel_1": {
+      "fontCharacter": "\\E007",
+      "fontColor": "#667186"
+    },
+    "_bicep": {
+      "fontCharacter": "\\E008",
+      "fontColor": "#6cb4ff"
+    },
+    "_bower": {
+      "fontCharacter": "\\E009",
+      "fontColor": "#ff8c42"
+    },
+    "_bsl": {
+      "fontCharacter": "\\E00A",
+      "fontColor": "#ff6b81"
+    },
+    "_c": {
+      "fontCharacter": "\\E00C",
+      "fontColor": "#6cb4ff"
+    },
+    "_c-sharp": {
+      "fontCharacter": "\\E00B",
+      "fontColor": "#6cb4ff"
+    },
+    "_c_1": {
+      "fontCharacter": "\\E00C",
+      "fontColor": "#b6a6f7"
+    },
+    "_c_2": {
+      "fontCharacter": "\\E00C",
+      "fontColor": "#f4c06a"
+    },
+    "_cake": {
+      "fontCharacter": "\\E00D",
+      "fontColor": "#ff6b81"
+    },
+    "_cake_php": {
+      "fontCharacter": "\\E00E",
+      "fontColor": "#ff6b81"
+    },
+    "_clock": {
+      "fontCharacter": "\\E012",
+      "fontColor": "#6cb4ff"
+    },
+    "_clock_1": {
+      "fontCharacter": "\\E012",
+      "fontColor": "#8f9ab0"
+    },
+    "_clojure": {
+      "fontCharacter": "\\E013",
+      "fontColor": "#8fd9a8"
+    },
+    "_clojure_1": {
+      "fontCharacter": "\\E013",
+      "fontColor": "#6cb4ff"
+    },
+    "_code-climate": {
+      "fontCharacter": "\\E014",
+      "fontColor": "#8fd9a8"
+    },
+    "_code-search": {
+      "fontCharacter": "\\E015",
+      "fontColor": "#b6a6f7"
+    },
+    "_coffee": {
+      "fontCharacter": "\\E016",
+      "fontColor": "#f4c06a"
+    },
+    "_coldfusion": {
+      "fontCharacter": "\\E018",
+      "fontColor": "#6cb4ff"
+    },
+    "_config": {
+      "fontCharacter": "\\E019",
+      "fontColor": "#8f9ab0"
+    },
+    "_cpp": {
+      "fontCharacter": "\\E01A",
+      "fontColor": "#6cb4ff"
+    },
+    "_cpp_1": {
+      "fontCharacter": "\\E01A",
+      "fontColor": "#b6a6f7"
+    },
+    "_cpp_2": {
+      "fontCharacter": "\\E01A",
+      "fontColor": "#f4c06a"
+    },
+    "_crystal": {
+      "fontCharacter": "\\E01B",
+      "fontColor": "#d5d9e2"
+    },
+    "_crystal_embedded": {
+      "fontCharacter": "\\E01C",
+      "fontColor": "#d5d9e2"
+    },
+    "_css": {
+      "fontCharacter": "\\E01D",
+      "fontColor": "#6cb4ff"
+    },
+    "_csv": {
+      "fontCharacter": "\\E01E",
+      "fontColor": "#8fd9a8"
+    },
+    "_cu": {
+      "fontCharacter": "\\E01F",
+      "fontColor": "#8fd9a8"
+    },
+    "_cu_1": {
+      "fontCharacter": "\\E01F",
+      "fontColor": "#b6a6f7"
+    },
+    "_d": {
+      "fontCharacter": "\\E020",
+      "fontColor": "#ff6b81"
+    },
+    "_dart": {
+      "fontCharacter": "\\E021",
+      "fontColor": "#6cb4ff"
+    },
+    "_db": {
+      "fontCharacter": "\\E022",
+      "fontColor": "#c792ea"
+    },
+    "_db_1": {
+      "fontCharacter": "\\E022",
+      "fontColor": "#6cb4ff"
+    },
+    "_default": {
+      "fontCharacter": "\\E023",
+      "fontColor": "#d5d9e2"
+    },
+    "_docker": {
+      "fontCharacter": "\\E025",
+      "fontColor": "#6cb4ff"
+    },
+    "_docker_1": {
+      "fontCharacter": "\\E025",
+      "fontColor": "#667186"
+    },
+    "_docker_2": {
+      "fontCharacter": "\\E025",
+      "fontColor": "#8fd9a8"
+    },
+    "_docker_3": {
+      "fontCharacter": "\\E025",
+      "fontColor": "#c792ea"
+    },
+    "_ejs": {
+      "fontCharacter": "\\E027",
+      "fontColor": "#f4c06a"
+    },
+    "_elixir": {
+      "fontCharacter": "\\E028",
+      "fontColor": "#b6a6f7"
+    },
+    "_elixir_script": {
+      "fontCharacter": "\\E029",
+      "fontColor": "#b6a6f7"
+    },
+    "_elm": {
+      "fontCharacter": "\\E02A",
+      "fontColor": "#6cb4ff"
+    },
+    "_eslint": {
+      "fontCharacter": "\\E02C",
+      "fontColor": "#b6a6f7"
+    },
+    "_eslint_1": {
+      "fontCharacter": "\\E02C",
+      "fontColor": "#667186"
+    },
+    "_ethereum": {
+      "fontCharacter": "\\E02D",
+      "fontColor": "#6cb4ff"
+    },
+    "_f-sharp": {
+      "fontCharacter": "\\E02E",
+      "fontColor": "#6cb4ff"
+    },
+    "_favicon": {
+      "fontCharacter": "\\E02F",
+      "fontColor": "#f4c06a"
+    },
+    "_firebase": {
+      "fontCharacter": "\\E030",
+      "fontColor": "#ff8c42"
+    },
+    "_firefox": {
+      "fontCharacter": "\\E031",
+      "fontColor": "#ff8c42"
+    },
+    "_font": {
+      "fontCharacter": "\\E033",
+      "fontColor": "#ff6b81"
+    },
+    "_git": {
+      "fontCharacter": "\\E034",
+      "fontColor": "#5d677b"
+    },
+    "_github": {
+      "fontCharacter": "\\E037",
+      "fontColor": "#d5d9e2"
+    },
+    "_gitlab": {
+      "fontCharacter": "\\E038",
+      "fontColor": "#ff8c42"
+    },
+    "_go": {
+      "fontCharacter": "\\E039",
+      "fontColor": "#6cb4ff"
+    },
+    "_go2": {
+      "fontCharacter": "\\E03A",
+      "fontColor": "#6cb4ff"
+    },
+    "_godot": {
+      "fontCharacter": "\\E03B",
+      "fontColor": "#6cb4ff"
+    },
+    "_godot_1": {
+      "fontCharacter": "\\E03B",
+      "fontColor": "#ff6b81"
+    },
+    "_godot_2": {
+      "fontCharacter": "\\E03B",
+      "fontColor": "#f4c06a"
+    },
+    "_godot_3": {
+      "fontCharacter": "\\E03B",
+      "fontColor": "#b6a6f7"
+    },
+    "_gradle": {
+      "fontCharacter": "\\E03C",
+      "fontColor": "#6cb4ff"
+    },
+    "_grails": {
+      "fontCharacter": "\\E03D",
+      "fontColor": "#8fd9a8"
+    },
+    "_graphql": {
+      "fontCharacter": "\\E03E",
+      "fontColor": "#c792ea"
+    },
+    "_grunt": {
+      "fontCharacter": "\\E03F",
+      "fontColor": "#ff8c42"
+    },
+    "_gulp": {
+      "fontCharacter": "\\E040",
+      "fontColor": "#ff6b81"
+    },
+    "_hacklang": {
+      "fontCharacter": "\\E041",
+      "fontColor": "#ff8c42"
+    },
+    "_haml": {
+      "fontCharacter": "\\E042",
+      "fontColor": "#ff6b81"
+    },
+    "_happenings": {
+      "fontCharacter": "\\E043",
+      "fontColor": "#6cb4ff"
+    },
+    "_haskell": {
+      "fontCharacter": "\\E044",
+      "fontColor": "#b6a6f7"
+    },
+    "_haxe": {
+      "fontCharacter": "\\E045",
+      "fontColor": "#ff8c42"
+    },
+    "_haxe_1": {
+      "fontCharacter": "\\E045",
+      "fontColor": "#f4c06a"
+    },
+    "_haxe_2": {
+      "fontCharacter": "\\E045",
+      "fontColor": "#6cb4ff"
+    },
+    "_haxe_3": {
+      "fontCharacter": "\\E045",
+      "fontColor": "#b6a6f7"
+    },
+    "_heroku": {
+      "fontCharacter": "\\E046",
+      "fontColor": "#b6a6f7"
+    },
+    "_hex": {
+      "fontCharacter": "\\E047",
+      "fontColor": "#ff6b81"
+    },
+    "_html": {
+      "fontCharacter": "\\E048",
+      "fontColor": "#6cb4ff"
+    },
+    "_html_1": {
+      "fontCharacter": "\\E048",
+      "fontColor": "#8fd9a8"
+    },
+    "_html_2": {
+      "fontCharacter": "\\E048",
+      "fontColor": "#f4c06a"
+    },
+    "_html_3": {
+      "fontCharacter": "\\E048",
+      "fontColor": "#ff8c42"
+    },
+    "_html_erb": {
+      "fontCharacter": "\\E049",
+      "fontColor": "#ff6b81"
+    },
+    "_ignored": {
+      "fontCharacter": "\\E04A",
+      "fontColor": "#5d677b"
+    },
+    "_illustrator": {
+      "fontCharacter": "\\E04B",
+      "fontColor": "#f4c06a"
+    },
+    "_image": {
+      "fontCharacter": "\\E04C",
+      "fontColor": "#b6a6f7"
+    },
+    "_info": {
+      "fontCharacter": "\\E04D",
+      "fontColor": "#6cb4ff"
+    },
+    "_ionic": {
+      "fontCharacter": "\\E04E",
+      "fontColor": "#6cb4ff"
+    },
+    "_jade": {
+      "fontCharacter": "\\E04F",
+      "fontColor": "#ff6b81"
+    },
+    "_java": {
+      "fontCharacter": "\\E050",
+      "fontColor": "#ff6b81"
+    },
+    "_java_1": {
+      "fontCharacter": "\\E050",
+      "fontColor": "#6cb4ff"
+    },
+    "_javascript": {
+      "fontCharacter": "\\E051",
+      "fontColor": "#f4c06a"
+    },
+    "_javascript_1": {
+      "fontCharacter": "\\E051",
+      "fontColor": "#ff8c42"
+    },
+    "_javascript_2": {
+      "fontCharacter": "\\E051",
+      "fontColor": "#6cb4ff"
+    },
+    "_jenkins": {
+      "fontCharacter": "\\E052",
+      "fontColor": "#ff6b81"
+    },
+    "_jinja": {
+      "fontCharacter": "\\E053",
+      "fontColor": "#ff6b81"
+    },
+    "_json": {
+      "fontCharacter": "\\E055",
+      "fontColor": "#f4c06a"
+    },
+    "_json_1": {
+      "fontCharacter": "\\E055",
+      "fontColor": "#8fd9a8"
+    },
+    "_julia": {
+      "fontCharacter": "\\E056",
+      "fontColor": "#b6a6f7"
+    },
+    "_karma": {
+      "fontCharacter": "\\E057",
+      "fontColor": "#8fd9a8"
+    },
+    "_kotlin": {
+      "fontCharacter": "\\E058",
+      "fontColor": "#ff8c42"
+    },
+    "_less": {
+      "fontCharacter": "\\E059",
+      "fontColor": "#6cb4ff"
+    },
+    "_license": {
+      "fontCharacter": "\\E05A",
+      "fontColor": "#f4c06a"
+    },
+    "_license_1": {
+      "fontCharacter": "\\E05A",
+      "fontColor": "#ff8c42"
+    },
+    "_license_2": {
+      "fontCharacter": "\\E05A",
+      "fontColor": "#ff6b81"
+    },
+    "_liquid": {
+      "fontCharacter": "\\E05B",
+      "fontColor": "#8fd9a8"
+    },
+    "_livescript": {
+      "fontCharacter": "\\E05C",
+      "fontColor": "#6cb4ff"
+    },
+    "_lock": {
+      "fontCharacter": "\\E05D",
+      "fontColor": "#8fd9a8"
+    },
+    "_lua": {
+      "fontCharacter": "\\E05E",
+      "fontColor": "#6cb4ff"
+    },
+    "_makefile": {
+      "fontCharacter": "\\E05F",
+      "fontColor": "#ff8c42"
+    },
+    "_makefile_1": {
+      "fontCharacter": "\\E05F",
+      "fontColor": "#b6a6f7"
+    },
+    "_makefile_2": {
+      "fontCharacter": "\\E05F",
+      "fontColor": "#8f9ab0"
+    },
+    "_makefile_3": {
+      "fontCharacter": "\\E05F",
+      "fontColor": "#6cb4ff"
+    },
+    "_markdown": {
+      "fontCharacter": "\\E060",
+      "fontColor": "#6cb4ff"
+    },
+    "_maven": {
+      "fontCharacter": "\\E061",
+      "fontColor": "#ff6b81"
+    },
+    "_mdo": {
+      "fontCharacter": "\\E062",
+      "fontColor": "#ff6b81"
+    },
+    "_mustache": {
+      "fontCharacter": "\\E063",
+      "fontColor": "#ff8c42"
+    },
+    "_nim": {
+      "fontCharacter": "\\E065",
+      "fontColor": "#f4c06a"
+    },
+    "_notebook": {
+      "fontCharacter": "\\E066",
+      "fontColor": "#6cb4ff"
+    },
+    "_npm": {
+      "fontCharacter": "\\E067",
+      "fontColor": "#5d677b"
+    },
+    "_npm_1": {
+      "fontCharacter": "\\E067",
+      "fontColor": "#ff6b81"
+    },
+    "_npm_ignored": {
+      "fontCharacter": "\\E068",
+      "fontColor": "#5d677b"
+    },
+    "_nunjucks": {
+      "fontCharacter": "\\E069",
+      "fontColor": "#8fd9a8"
+    },
+    "_ocaml": {
+      "fontCharacter": "\\E06A",
+      "fontColor": "#ff8c42"
+    },
+    "_odata": {
+      "fontCharacter": "\\E06B",
+      "fontColor": "#ff8c42"
+    },
+    "_pddl": {
+      "fontCharacter": "\\E06C",
+      "fontColor": "#b6a6f7"
+    },
+    "_pdf": {
+      "fontCharacter": "\\E06D",
+      "fontColor": "#ff6b81"
+    },
+    "_perl": {
+      "fontCharacter": "\\E06E",
+      "fontColor": "#6cb4ff"
+    },
+    "_photoshop": {
+      "fontCharacter": "\\E06F",
+      "fontColor": "#6cb4ff"
+    },
+    "_php": {
+      "fontCharacter": "\\E070",
+      "fontColor": "#b6a6f7"
+    },
+    "_pipeline": {
+      "fontCharacter": "\\E071",
+      "fontColor": "#ff8c42"
+    },
+    "_plan": {
+      "fontCharacter": "\\E072",
+      "fontColor": "#8fd9a8"
+    },
+    "_platformio": {
+      "fontCharacter": "\\E073",
+      "fontColor": "#ff8c42"
+    },
+    "_powershell": {
+      "fontCharacter": "\\E074",
+      "fontColor": "#6cb4ff"
+    },
+    "_prisma": {
+      "fontCharacter": "\\E075",
+      "fontColor": "#6cb4ff"
+    },
+    "_prolog": {
+      "fontCharacter": "\\E077",
+      "fontColor": "#ff8c42"
+    },
+    "_pug": {
+      "fontCharacter": "\\E078",
+      "fontColor": "#ff6b81"
+    },
+    "_puppet": {
+      "fontCharacter": "\\E079",
+      "fontColor": "#f4c06a"
+    },
+    "_purescript": {
+      "fontCharacter": "\\E07A",
+      "fontColor": "#d5d9e2"
+    },
+    "_python": {
+      "fontCharacter": "\\E07B",
+      "fontColor": "#6cb4ff"
+    },
+    "_react": {
+      "fontCharacter": "\\E07D",
+      "fontColor": "#6cb4ff"
+    },
+    "_react_1": {
+      "fontCharacter": "\\E07D",
+      "fontColor": "#ff8c42"
+    },
+    "_reasonml": {
+      "fontCharacter": "\\E07E",
+      "fontColor": "#ff6b81"
+    },
+    "_rescript": {
+      "fontCharacter": "\\E07F",
+      "fontColor": "#ff6b81"
+    },
+    "_rescript_1": {
+      "fontCharacter": "\\E07F",
+      "fontColor": "#c792ea"
+    },
+    "_rollup": {
+      "fontCharacter": "\\E080",
+      "fontColor": "#ff6b81"
+    },
+    "_ruby": {
+      "fontCharacter": "\\E081",
+      "fontColor": "#ff6b81"
+    },
+    "_rust": {
+      "fontCharacter": "\\E082",
+      "fontColor": "#8f9ab0"
+    },
+    "_salesforce": {
+      "fontCharacter": "\\E083",
+      "fontColor": "#6cb4ff"
+    },
+    "_sass": {
+      "fontCharacter": "\\E084",
+      "fontColor": "#c792ea"
+    },
+    "_sbt": {
+      "fontCharacter": "\\E085",
+      "fontColor": "#6cb4ff"
+    },
+    "_scala": {
+      "fontCharacter": "\\E086",
+      "fontColor": "#ff6b81"
+    },
+    "_shell": {
+      "fontCharacter": "\\E089",
+      "fontColor": "#8fd9a8"
+    },
+    "_slim": {
+      "fontCharacter": "\\E08A",
+      "fontColor": "#ff8c42"
+    },
+    "_smarty": {
+      "fontCharacter": "\\E08B",
+      "fontColor": "#f4c06a"
+    },
+    "_spring": {
+      "fontCharacter": "\\E08C",
+      "fontColor": "#8fd9a8"
+    },
+    "_stylelint": {
+      "fontCharacter": "\\E08D",
+      "fontColor": "#d5d9e2"
+    },
+    "_stylelint_1": {
+      "fontCharacter": "\\E08D",
+      "fontColor": "#667186"
+    },
+    "_stylus": {
+      "fontCharacter": "\\E08E",
+      "fontColor": "#8fd9a8"
+    },
+    "_sublime": {
+      "fontCharacter": "\\E08F",
+      "fontColor": "#ff8c42"
+    },
+    "_svelte": {
+      "fontCharacter": "\\E090",
+      "fontColor": "#ff6b81"
+    },
+    "_svg": {
+      "fontCharacter": "\\E091",
+      "fontColor": "#b6a6f7"
+    },
+    "_svg_1": {
+      "fontCharacter": "\\E091",
+      "fontColor": "#6cb4ff"
+    },
+    "_swift": {
+      "fontCharacter": "\\E092",
+      "fontColor": "#ff8c42"
+    },
+    "_terraform": {
+      "fontCharacter": "\\E093",
+      "fontColor": "#b6a6f7"
+    },
+    "_tex": {
+      "fontCharacter": "\\E094",
+      "fontColor": "#6cb4ff"
+    },
+    "_tex_1": {
+      "fontCharacter": "\\E094",
+      "fontColor": "#f4c06a"
+    },
+    "_tex_2": {
+      "fontCharacter": "\\E094",
+      "fontColor": "#ff8c42"
+    },
+    "_tex_3": {
+      "fontCharacter": "\\E094",
+      "fontColor": "#d5d9e2"
+    },
+    "_todo": {
+      "fontCharacter": "\\E096"
+    },
+    "_tsconfig": {
+      "fontCharacter": "\\E097",
+      "fontColor": "#6cb4ff"
+    },
+    "_twig": {
+      "fontCharacter": "\\E098",
+      "fontColor": "#8fd9a8"
+    },
+    "_typescript": {
+      "fontCharacter": "\\E099",
+      "fontColor": "#6cb4ff"
+    },
+    "_typescript_1": {
+      "fontCharacter": "\\E099",
+      "fontColor": "#ff8c42"
+    },
+    "_vala": {
+      "fontCharacter": "\\E09A",
+      "fontColor": "#8f9ab0"
+    },
+    "_video": {
+      "fontCharacter": "\\E09B",
+      "fontColor": "#c792ea"
+    },
+    "_vite": {
+      "fontCharacter": "\\E09C",
+      "fontColor": "#f4c06a"
+    },
+    "_vue": {
+      "fontCharacter": "\\E09D",
+      "fontColor": "#8fd9a8"
+    },
+    "_wasm": {
+      "fontCharacter": "\\E09E",
+      "fontColor": "#b6a6f7"
+    },
+    "_wat": {
+      "fontCharacter": "\\E09F",
+      "fontColor": "#b6a6f7"
+    },
+    "_webpack": {
+      "fontCharacter": "\\E0A0",
+      "fontColor": "#6cb4ff"
+    },
+    "_wgt": {
+      "fontCharacter": "\\E0A1",
+      "fontColor": "#6cb4ff"
+    },
+    "_windows": {
+      "fontCharacter": "\\E0A2",
+      "fontColor": "#6cb4ff"
+    },
+    "_word": {
+      "fontCharacter": "\\E0A3",
+      "fontColor": "#6cb4ff"
+    },
+    "_xls": {
+      "fontCharacter": "\\E0A4",
+      "fontColor": "#8fd9a8"
+    },
+    "_xml": {
+      "fontCharacter": "\\E0A5",
+      "fontColor": "#ff8c42"
+    },
+    "_yarn": {
+      "fontCharacter": "\\E0A6",
+      "fontColor": "#6cb4ff"
+    },
+    "_yml": {
+      "fontCharacter": "\\E0A7",
+      "fontColor": "#b6a6f7"
+    },
+    "_zig": {
+      "fontCharacter": "\\E0A8",
+      "fontColor": "#ff8c42"
+    },
+    "_zip": {
+      "fontCharacter": "\\E0A9",
+      "fontColor": "#ff6b81"
+    },
+    "_zip_1": {
+      "fontCharacter": "\\E0A9",
+      "fontColor": "#8f9ab0"
+    },
+    "_ep_folder": {
+      "iconPath": "./ep_folder.svg"
+    },
+    "_ep_folder_open": {
+      "iconPath": "./ep_folder_open.svg"
+    },
+    "_ep_folder_dim": {
+      "iconPath": "./ep_folder_dim.svg"
+    },
+    "_ep_folder_dim_open": {
+      "iconPath": "./ep_folder_dim_open.svg"
+    },
+    "_ep_claude": {
+      "fontCharacter": "\\E023",
+      "fontColor": "#ff8c42"
+    }
+  },
+  "file": "_default",
+  "folder": "_ep_folder",
+  "folderExpanded": "_ep_folder_open",
+  "rootFolder": "_ep_folder",
+  "rootFolderExpanded": "_ep_folder_open",
+  "folderNames": {
+    "node_modules": "_ep_folder_dim",
+    "dist": "_ep_folder_dim",
+    "build": "_ep_folder_dim",
+    ".git": "_ep_folder_dim",
+    "target": "_ep_folder_dim",
+    ".next": "_ep_folder_dim",
+    ".turbo": "_ep_folder_dim",
+    "coverage": "_ep_folder_dim"
+  },
+  "folderNamesExpanded": {
+    "node_modules": "_ep_folder_dim_open",
+    "dist": "_ep_folder_dim_open",
+    "build": "_ep_folder_dim_open",
+    ".git": "_ep_folder_dim_open",
+    "target": "_ep_folder_dim_open",
+    ".next": "_ep_folder_dim_open",
+    ".turbo": "_ep_folder_dim_open",
+    "coverage": "_ep_folder_dim_open"
+  },
+  "fileExtensions": {
+    "bsl": "_bsl",
+    "mdo": "_mdo",
+    "cls": "_salesforce",
+    "apex": "_salesforce",
+    "asm": "_asm",
+    "s": "_asm",
+    "bicep": "_bicep",
+    "bzl": "_bazel",
+    "bazel": "_bazel",
+    "build": "_bazel",
+    "workspace": "_bazel",
+    "bazelignore": "_bazel",
+    "bazelversion": "_bazel",
+    "h": "_c_1",
+    "aspx": "_html",
+    "ascx": "_html_1",
+    "asax": "_html_2",
+    "master": "_html_2",
+    "hh": "_cpp_1",
+    "hpp": "_cpp_1",
+    "hxx": "_cpp_1",
+    "h++": "_cpp_1",
+    "edn": "_clojure_1",
+    "cfc": "_coldfusion",
+    "cfm": "_coldfusion",
+    "litcoffee": "_coffee",
+    "config": "_config",
+    "cr": "_crystal",
+    "ecr": "_crystal_embedded",
+    "slang": "_crystal_embedded",
+    "cson": "_json",
+    "css.map": "_css",
+    "sss": "_css",
+    "csv": "_csv",
+    "xls": "_xls",
+    "xlsx": "_xls",
+    "cuh": "_cu_1",
+    "hu": "_cu_1",
+    "cake": "_cake",
+    "ctp": "_cake_php",
+    "d": "_d",
+    "doc": "_word",
+    "docx": "_word",
+    "ejs": "_ejs",
+    "ex": "_elixir",
+    "exs": "_elixir_script",
+    "elm": "_elm",
+    "ico": "_favicon",
+    "gitconfig": "_git",
+    "gitkeep": "_git",
+    "gitattributes": "_git",
+    "gitmodules": "_git",
+    "slide": "_go",
+    "article": "_go",
+    "gd": "_godot",
+    "godot": "_godot_1",
+    "tres": "_godot_2",
+    "tscn": "_godot_3",
+    "gradle": "_gradle",
+    "gsp": "_grails",
+    "gql": "_graphql",
+    "graphql": "_graphql",
+    "graphqls": "_graphql",
+    "hack": "_hacklang",
+    "haml": "_haml",
+    "hs": "_haskell",
+    "lhs": "_haskell",
+    "hx": "_haxe",
+    "hxs": "_haxe_1",
+    "hxp": "_haxe_2",
+    "hxml": "_haxe_3",
+    "jade": "_jade",
+    "class": "_java_1",
+    "classpath": "_java",
+    "js.map": "_javascript",
+    "cjs.map": "_javascript",
+    "mjs.map": "_javascript",
+    "spec.js": "_javascript_1",
+    "spec.cjs": "_javascript_1",
+    "spec.mjs": "_javascript_1",
+    "test.js": "_javascript_1",
+    "test.cjs": "_javascript_1",
+    "test.mjs": "_javascript_1",
+    "es": "_javascript",
+    "es5": "_javascript",
+    "es7": "_javascript",
+    "jinja": "_jinja",
+    "jinja2": "_jinja",
+    "kt": "_kotlin",
+    "kts": "_kotlin",
+    "liquid": "_liquid",
+    "ls": "_livescript",
+    "argdown": "_argdown",
+    "ad": "_argdown",
+    "mustache": "_mustache",
+    "stache": "_mustache",
+    "nim": "_nim",
+    "nims": "_nim",
+    "github-issues": "_github",
+    "ipynb": "_notebook",
+    "njk": "_nunjucks",
+    "nunjucks": "_nunjucks",
+    "nunjs": "_nunjucks",
+    "nunj": "_nunjucks",
+    "njs": "_nunjucks",
+    "nj": "_nunjucks",
+    "npm-debug.log": "_npm",
+    "npmignore": "_npm_1",
+    "npmrc": "_npm_1",
+    "ml": "_ocaml",
+    "mli": "_ocaml",
+    "cmx": "_ocaml",
+    "cmxa": "_ocaml",
+    "odata": "_odata",
+    "php.inc": "_php",
+    "pipeline": "_pipeline",
+    "pddl": "_pddl",
+    "plan": "_plan",
+    "happenings": "_happenings",
+    "prisma": "_prisma",
+    "pp": "_puppet",
+    "epp": "_puppet",
+    "purs": "_purescript",
+    "spec.jsx": "_react_1",
+    "test.jsx": "_react_1",
+    "cjsx": "_react",
+    "spec.tsx": "_react_1",
+    "test.tsx": "_react_1",
+    "re": "_reasonml",
+    "res": "_rescript",
+    "resi": "_rescript_1",
+    "r": "_R",
+    "rmd": "_R",
+    "erb": "_html_erb",
+    "erb.html": "_html_erb",
+    "html.erb": "_html_erb",
+    "sass": "_sass",
+    "springbeans": "_spring",
+    "slim": "_slim",
+    "smarty.tpl": "_smarty",
+    "tpl": "_smarty",
+    "sbt": "_sbt",
+    "scala": "_scala",
+    "sol": "_ethereum",
+    "styl": "_stylus",
+    "svelte": "_svelte",
+    "soql": "_db_1",
+    "tf": "_terraform",
+    "tf.json": "_terraform",
+    "tfvars": "_terraform",
+    "tfvars.json": "_terraform",
+    "dtx": "_tex_2",
+    "ins": "_tex_3",
+    "toml": "_config",
+    "twig": "_twig",
+    "spec.ts": "_typescript_1",
+    "test.ts": "_typescript_1",
+    "vala": "_vala",
+    "vapi": "_vala",
+    "component": "_html_3",
+    "vue": "_vue",
+    "wasm": "_wasm",
+    "wat": "_wat",
+    "pro": "_prolog",
+    "zig": "_zig",
+    "jar": "_zip",
+    "zip": "_zip_1",
+    "wgt": "_wgt",
+    "ai": "_illustrator",
+    "psd": "_photoshop",
+    "pdf": "_pdf",
+    "eot": "_font",
+    "ttf": "_font",
+    "woff": "_font",
+    "woff2": "_font",
+    "otf": "_font",
+    "avif": "_image",
+    "gif": "_image",
+    "jpg": "_image",
+    "jpeg": "_image",
+    "png": "_image",
+    "pxm": "_image",
+    "svg": "_svg",
+    "svgx": "_image",
+    "tiff": "_image",
+    "webp": "_image",
+    "sublime-project": "_sublime",
+    "sublime-workspace": "_sublime",
+    "mov": "_video",
+    "ogv": "_video",
+    "webm": "_video",
+    "avi": "_video",
+    "mpg": "_video",
+    "mp4": "_video",
+    "mp3": "_audio",
+    "ogg": "_audio",
+    "wav": "_audio",
+    "flac": "_audio",
+    "3ds": "_svg_1",
+    "3dm": "_svg_1",
+    "stl": "_svg_1",
+    "obj": "_svg_1",
+    "dae": "_svg_1",
+    "babelrc": "_babel",
+    "babelrc.js": "_babel",
+    "babelrc.cjs": "_babel",
+    "bazelrc": "_bazel_1",
+    "bowerrc": "_bower",
+    "dockerignore": "_docker_1",
+    "codeclimate.yml": "_code-climate",
+    "eslintrc": "_eslint",
+    "eslintrc.js": "_eslint",
+    "eslintrc.cjs": "_eslint",
+    "eslintrc.yaml": "_eslint",
+    "eslintrc.yml": "_eslint",
+    "eslintrc.json": "_eslint",
+    "eslintignore": "_eslint_1",
+    "firebaserc": "_firebase",
+    "gitlab-ci.yml": "_gitlab",
+    "jshintrc": "_javascript_2",
+    "jscsrc": "_javascript_2",
+    "stylelintrc": "_stylelint",
+    "stylelintrc.json": "_stylelint",
+    "stylelintrc.yaml": "_stylelint",
+    "stylelintrc.yml": "_stylelint",
+    "stylelintrc.js": "_stylelint",
+    "stylelintignore": "_stylelint_1",
+    "direnv": "_config",
+    "static": "_config",
+    "slugignore": "_config",
+    "tmp": "_clock_1",
+    "htaccess": "_config",
+    "key": "_lock",
+    "cert": "_lock",
+    "cer": "_lock",
+    "crt": "_lock",
+    "pem": "_lock",
+    "ds_store": "_ignored"
+  },
+  "fileNames": {
+    "mix": "_hex",
+    "karma.conf.js": "_karma",
+    "karma.conf.cjs": "_karma",
+    "karma.conf.mjs": "_karma",
+    "karma.conf.coffee": "_karma",
+    "readme.md": "_info",
+    "readme.txt": "_info",
+    "readme": "_info",
+    "changelog.md": "_clock",
+    "changelog.txt": "_clock",
+    "changelog": "_clock",
+    "changes.md": "_clock",
+    "changes.txt": "_clock",
+    "changes": "_clock",
+    "version.md": "_clock",
+    "version.txt": "_clock",
+    "version": "_clock",
+    "mvnw": "_maven",
+    "pom.xml": "_maven",
+    "tsconfig.json": "_tsconfig",
+    "vite.config.js": "_vite",
+    "vite.config.ts": "_vite",
+    "vite.config.mjs": "_vite",
+    "vite.config.mts": "_vite",
+    "vite.config.cjs": "_vite",
+    "vite.config.cts": "_vite",
+    "swagger.json": "_json_1",
+    "swagger.yml": "_json_1",
+    "swagger.yaml": "_json_1",
+    "mime.types": "_config",
+    "jenkinsfile": "_jenkins",
+    "babel.config.js": "_babel",
+    "babel.config.json": "_babel",
+    "babel.config.cjs": "_babel",
+    "build": "_bazel",
+    "build.bazel": "_bazel",
+    "workspace": "_bazel",
+    "workspace.bazel": "_bazel",
+    "bower.json": "_bower",
+    "docker-healthcheck": "_docker_2",
+    "eslint.config.js": "_eslint",
+    "firebase.json": "_firebase",
+    "geckodriver": "_firefox",
+    "gruntfile.js": "_grunt",
+    "gruntfile.babel.js": "_grunt",
+    "gruntfile.coffee": "_grunt",
+    "gulpfile": "_gulp",
+    "gulpfile.js": "_gulp",
+    "ionic.config.json": "_ionic",
+    "ionic.project": "_ionic",
+    "platformio.ini": "_platformio",
+    "rollup.config.js": "_rollup",
+    "sass-lint.yml": "_sass",
+    "stylelint.config.js": "_stylelint",
+    "stylelint.config.cjs": "_stylelint",
+    "stylelint.config.mjs": "_stylelint",
+    "yarn.clean": "_yarn",
+    "yarn.lock": "_yarn",
+    "webpack.config.js": "_webpack",
+    "webpack.config.cjs": "_webpack",
+    "webpack.config.mjs": "_webpack",
+    "webpack.config.ts": "_webpack",
+    "webpack.config.build.js": "_webpack",
+    "webpack.config.build.cjs": "_webpack",
+    "webpack.config.build.mjs": "_webpack",
+    "webpack.config.build.ts": "_webpack",
+    "webpack.common.js": "_webpack",
+    "webpack.common.cjs": "_webpack",
+    "webpack.common.mjs": "_webpack",
+    "webpack.common.ts": "_webpack",
+    "webpack.dev.js": "_webpack",
+    "webpack.dev.cjs": "_webpack",
+    "webpack.dev.mjs": "_webpack",
+    "webpack.dev.ts": "_webpack",
+    "webpack.prod.js": "_webpack",
+    "webpack.prod.cjs": "_webpack",
+    "webpack.prod.mjs": "_webpack",
+    "webpack.prod.ts": "_webpack",
+    "license": "_license",
+    "licence": "_license",
+    "license.txt": "_license",
+    "licence.txt": "_license",
+    "license.md": "_license",
+    "licence.md": "_license",
+    "copying": "_license",
+    "copying.txt": "_license",
+    "copying.md": "_license",
+    "compiling": "_license_1",
+    "compiling.txt": "_license_1",
+    "compiling.md": "_license_1",
+    "contributing": "_license_2",
+    "contributing.txt": "_license_2",
+    "contributing.md": "_license_2",
+    "qmakefile": "_makefile_1",
+    "omakefile": "_makefile_2",
+    "cmakelists.txt": "_makefile_3",
+    "procfile": "_heroku",
+    "todo": "_todo",
+    "todo.txt": "_todo",
+    "todo.md": "_todo",
+    "npm-debug.log": "_npm_ignored",
+    ".luarc.json": "_lua",
+    "stylua.toml": "_lua",
+    ".stylua.toml": "_lua",
+    "claude.md": "_ep_claude"
+  },
+  "languageIds": {
+    "bat": "_windows",
+    "clojure": "_clojure",
+    "coffeescript": "_coffee",
+    "jsonc": "_json",
+    "json": "_json",
+    "c": "_c",
+    "cpp": "_cpp",
+    "cuda-cpp": "_cu",
+    "csharp": "_c-sharp",
+    "css": "_css",
+    "dart": "_dart",
+    "dockerfile": "_docker",
+    "dotenv": "_config",
+    "ignore": "_git",
+    "fsharp": "_f-sharp",
+    "git-commit": "_git",
+    "go": "_go2",
+    "groovy": "_grails",
+    "handlebars": "_mustache",
+    "html": "_html_3",
+    "properties": "_config",
+    "java": "_java",
+    "javascriptreact": "_react",
+    "javascript": "_javascript",
+    "julia": "_julia",
+    "tex": "_tex_1",
+    "latex": "_tex",
+    "less": "_less",
+    "lua": "_lua",
+    "makefile": "_makefile",
+    "markdown": "_markdown",
+    "objective-c": "_c_2",
+    "objective-cpp": "_cpp_2",
+    "perl": "_perl",
+    "php": "_php",
+    "powershell": "_powershell",
+    "jade": "_pug",
+    "python": "_python",
+    "r": "_R",
+    "razor": "_html",
+    "ruby": "_ruby",
+    "rust": "_rust",
+    "scss": "_sass",
+    "search-result": "_code-search",
+    "shellscript": "_shell",
+    "sql": "_db",
+    "swift": "_swift",
+    "typescript": "_typescript",
+    "typescriptreact": "_react",
+    "xml": "_xml",
+    "dockercompose": "_docker_3",
+    "yaml": "_yml",
+    "argdown": "_argdown",
+    "bicep": "_bicep",
+    "elixir": "_elixir",
+    "elm": "_elm",
+    "erb": "_html_erb",
+    "github-issues": "_github",
+    "gradle": "_gradle",
+    "godot": "_godot",
+    "haml": "_haml",
+    "haskell": "_haskell",
+    "haxe": "_haxe",
+    "jinja": "_jinja",
+    "kotlin": "_kotlin",
+    "mustache": "_mustache",
+    "nunjucks": "_nunjucks",
+    "ocaml": "_ocaml",
+    "rescript": "_rescript",
+    "sass": "_sass",
+    "stylus": "_stylus",
+    "terraform": "_terraform",
+    "todo": "_todo",
+    "vala": "_vala",
+    "vue": "_vue",
+    "jsonl": "_json",
+    "postcss": "_css",
+    "django-html": "_html_3",
+    "blade": "_php",
+    "prompt": "_markdown",
+    "instructions": "_markdown",
+    "chatagent": "_markdown",
+    "skill": "_markdown"
+  }
+}
