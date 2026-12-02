@@ -30,7 +30,9 @@ All syntax colors reach at least 4.5 : 1 contrast on the editor background (`#0f
 
 ## Languages
 
-The same roles use the same colors everywhere. Tuned scopes include TypeScript/JavaScript (incl. JSX/TSX), HTML, CSS/SCSS/Less, JSON (nesting levels in different colors), YAML, TOML/INI, Markdown, Python, Rust (lifetimes, macros, attributes), Lua, SQL, Shell/PowerShell, Dockerfile, Go, Java, C/C++, C#, PHP, Ruby and Diff.
+The same roles use the same colors everywhere. Tuned scopes include TypeScript/JavaScript (incl. JSX/TSX), HTML, CSS/SCSS/Less, JSON (nesting levels in different colors), YAML, TOML/INI, Markdown, Python, Rust (lifetimes, macros, attributes), Lua, SQL, Shell/PowerShell, Batch (`.bat`, `.cmd`), Dockerfile, Go, Java, Kotlin, C/C++, C#, PHP, Ruby and Diff.
+
+VS Code has no built-in Kotlin grammar. The Kotlin colors are tuned for the grammars of the common Kotlin extensions (`fwcd.kotlin` and `mathiasfrohlich.Kotlin`).
 
 Semantic highlighting is enabled and used by TypeScript, Rust and Python.
 

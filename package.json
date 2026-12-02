@@ -2,7 +2,7 @@
   "name": "endpoint-dark",
   "displayName": "Endpoint Dark",
   "description": "A dark theme with cool graphite surfaces and a single warm ember accent, plus matching file icons and product icons. Broad syntax highlighting for web, systems languages, scripts and config formats.",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "publisher": "nowak-development",
   "author": {
     "name": "Nowak Development"

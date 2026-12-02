@@ -22,7 +22,7 @@ const P = {
 const t = (scope, foreground, fontStyle) => {
   const settings = {};
   if (foreground) settings.foreground = foreground;
-  if (fontStyle) settings.fontStyle = fontStyle;
+  if (fontStyle !== undefined) settings.fontStyle = fontStyle;
   return { scope, settings };
 };
 
@@ -113,6 +113,9 @@ const tokenColors = [
   t(['support.function.builtin.shell', 'entity.name.command.shell', 'support.function.powershell', 'entity.name.function.powershell', 'entity.name.function.call.shell'], P.sky),
   t(['constant.other.option.dash.shell', 'string.unquoted.argument.shell constant.other.option', 'constant.other.option', 'variable.parameter.option', 'variable.parameter.switch.powershell'], P.peach, 'italic'),
   t(['keyword.other.special-method.dockerfile', 'keyword.other.dockerfile', 'keyword.control.dockerfile'], P.ember),
+  t(['keyword.command.batchfile'], P.sky),
+  t(['variable.other.readwrite.batchfile', 'punctuation.definition.variable.batchfile', 'punctuation.definition.variable.begin.batchfile', 'punctuation.definition.variable.end.batchfile', 'meta.variable.substitution.batchfile', 'meta.variable.substring.batchfile'], P.peach),
+  t(['keyword.command.rem.batchfile', 'comment.line.rem.batchfile punctuation.separator.batchfile'], P.comment, 'italic'),
 
   // SQL
   t(['keyword.other.DML.sql', 'keyword.other.DDL.sql', 'keyword.other.sql', 'keyword.other.create.sql', 'keyword.other.alias.sql', 'keyword.other.order.sql', 'keyword.other.data-integrity.sql', 'keyword.other.cascade.sql'], P.ember),
@@ -142,6 +145,13 @@ const tokenColors = [
   // Sonstiges
   t(['entity.name.label', 'entity.name.goto-label', 'support.other.variable'], P.amber),
   t(['entity.name.package.go', 'entity.name.import.go', 'support.other.namespace'], P.teal),
+  t(['entity.name.package.kotlin'], P.teal),
+  t(['entity.name.type.annotation.kotlin', 'entity.name.type.annotation-site.kotlin'], P.orchid),
+  t(['constant.other.key.kotlin'], P.peach, 'italic'),
+  t(['entity.string.template.element.kotlin', 'meta.template.expression.kotlin'], P.fg),
+  t(['entity.string.template.element.kotlin punctuation.definition.keyword.kotlin', 'entity.string.template.element.kotlin punctuation.section.block'], P.ember),
+  t(['punctuation.seperator.kotlin', 'punctuation.seperator.property.kotlin'], P.punct),
+  t(['variable.language.wildcard.kotlin'], P.operator, ''),
   t(['variable.other.constant.ruby', 'support.class.ruby', 'entity.name.type.module.ruby'], P.teal),
   t(['constant.other.symbol.ruby', 'constant.language.symbol.ruby', 'punctuation.definition.constant.ruby'], P.amber),
   t(['variable.other.php', 'punctuation.definition.variable.php'], P.fg),

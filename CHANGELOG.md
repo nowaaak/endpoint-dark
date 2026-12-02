@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.1
+
+- Kotlin (`.kt`, `.kts`): annotations in the decorator color, package and import paths as namespaces, code inside `${...}` string templates no longer takes the string color.
+- Batch (`.bat`, `.cmd`): commands like `echo` and `set` in the function color as in Shell, `%VAR%` in the variable color, `REM` comments fully dimmed.
+
 ## 0.5.0
 
 - Renamed everything to **Endpoint**: **Endpoint Dark**, **Endpoint Dark (Quiet)**, **Endpoint Icons** and **Endpoint Product Icons**.

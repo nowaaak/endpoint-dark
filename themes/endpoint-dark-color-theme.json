@@ -1056,6 +1056,37 @@
     },
     {
       "scope": [
+        "keyword.command.batchfile"
+      ],
+      "settings": {
+        "foreground": "#6cb4ff"
+      }
+    },
+    {
+      "scope": [
+        "variable.other.readwrite.batchfile",
+        "punctuation.definition.variable.batchfile",
+        "punctuation.definition.variable.begin.batchfile",
+        "punctuation.definition.variable.end.batchfile",
+        "meta.variable.substitution.batchfile",
+        "meta.variable.substring.batchfile"
+      ],
+      "settings": {
+        "foreground": "#f0b79a"
+      }
+    },
+    {
+      "scope": [
+        "keyword.command.rem.batchfile",
+        "comment.line.rem.batchfile punctuation.separator.batchfile"
+      ],
+      "settings": {
+        "foreground": "#74809a",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": [
         "keyword.other.DML.sql",
         "keyword.other.DDL.sql",
         "keyword.other.sql",
@@ -1272,6 +1303,68 @@
       ],
       "settings": {
         "foreground": "#4fd1c5"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.package.kotlin"
+      ],
+      "settings": {
+        "foreground": "#4fd1c5"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.type.annotation.kotlin",
+        "entity.name.type.annotation-site.kotlin"
+      ],
+      "settings": {
+        "foreground": "#c792ea"
+      }
+    },
+    {
+      "scope": [
+        "constant.other.key.kotlin"
+      ],
+      "settings": {
+        "foreground": "#f0b79a",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": [
+        "entity.string.template.element.kotlin",
+        "meta.template.expression.kotlin"
+      ],
+      "settings": {
+        "foreground": "#d5d9e2"
+      }
+    },
+    {
+      "scope": [
+        "entity.string.template.element.kotlin punctuation.definition.keyword.kotlin",
+        "entity.string.template.element.kotlin punctuation.section.block"
+      ],
+      "settings": {
+        "foreground": "#ff8c42"
+      }
+    },
+    {
+      "scope": [
+        "punctuation.seperator.kotlin",
+        "punctuation.seperator.property.kotlin"
+      ],
+      "settings": {
+        "foreground": "#a3acbd"
+      }
+    },
+    {
+      "scope": [
+        "variable.language.wildcard.kotlin"
+      ],
+      "settings": {
+        "foreground": "#8f9ab0",
+        "fontStyle": ""
       }
     },
     {
